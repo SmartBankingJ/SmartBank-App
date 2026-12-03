@@ -21,3 +21,9 @@ tmp/
 # Personal generated deliverables stay outside repositories.
 /output/
 /docs/Cahier-des-charges-SmartBanking-Fraude.md
+
+# Local secrets, archives and DB binaries
+.env
+*.local.properties
+mariadb*
+*.zip
